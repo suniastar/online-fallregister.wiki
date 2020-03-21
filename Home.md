@@ -22,7 +22,7 @@ https://www.rki.de/DE/Content/InfAZ/N/Neuartiges_Coronavirus/Empfehlung_Meldung.
 | Diagnose oder Verdachtsdiagnose** |                |                |
 |         Datum Erkrankung          |                |                |
 |          Datum Diagnose           |                |                |
-|            Datum Tode             |                |                |
+|            Datum Tod              |                |                |
 |    vermuteter Infektionsquelle    |                |                |
 |    vermuteter Zeitpunkt/spanne    |                |                |
 |        Artz-Überweisungen         |                |                |
