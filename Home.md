@@ -1,6 +1,12 @@
 Welcome to the online-fallregister wiki!
 
+## Digitalisierung des Arztmeldebogen gemäß §§ 6, 8, 9 IfSG
 
+Wir digitalisieren den Arztmeldebogen für Meldepflichtige Krankheiten, spezialisiert für die Meldung von Corona Fällen.
+Zur Vereinfachung des Meldeweges zw. Arzt und des zuständigen Gesundheitsamtes.
+Eine Meldung kann per Onlineformular erfolgen, sowie per CVS Import. 
+
+ID: 0034/ 1228
 
 ## Meldeinhalte die das RKI benötigt:
 https://www.rki.de/DE/Content/InfAZ/N/Neuartiges_Coronavirus/Empfehlung_Meldung.html
